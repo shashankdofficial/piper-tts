@@ -39,7 +39,7 @@ models/
 # models/*.onnx.json
 
 # Piper Binaries
-# piper/
+piper/
 
 # IDEs
 .vscode/
