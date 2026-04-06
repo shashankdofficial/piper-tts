@@ -32,6 +32,9 @@ env.bak/
 venv.bak/
 
 # Piper Models (Large binary files)
+models/
+*.onnx
+*.wav
 # models/*.onnx
 # models/*.onnx.json
 
